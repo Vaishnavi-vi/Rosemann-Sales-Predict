@@ -111,7 +111,7 @@ POST /predict
   "date": "2015-08-01"
 }
 
-git clone https://github.com/<your-username>/rossmann-sales-prediction.git
+git clone https://github.com/Vaishnavi-vi/rossmann-sales-prediction.git
 cd rossmann-sales-prediction
 code .
 fastapi->uvicorn main.main:app --reload
